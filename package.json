@@ -64,11 +64,16 @@
     },
     "express-rate-limit": "^8.7.2",
     "@angular/build": {
-      "vite": "^7.3.8"
+      "vite": "^7.3.8",
+      "semver@7.7.2": "^7.8.6"
     },
     "@angular-devkit/build-angular": {
       "http-proxy-middleware": "^3.0.11",
-      "terser": "^5.51.3"
+      "terser": "^5.51.3",
+      "semver@7.7.2": "^7.8.6"
+    },
+    "@angular/cli": {
+      "semver@7.7.2": "^7.8.6"
     }
   }
 }
