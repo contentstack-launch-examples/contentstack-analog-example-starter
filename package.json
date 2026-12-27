@@ -60,6 +60,7 @@
     "webpack-dev-middleware": "^7.4.6",
     "qs": "^6.16.2",
     "webpack-dev-server": {
+      ".": "^5.2.7",
       "qs": "~6.16.2"
     },
     "express-rate-limit": "^8.7.2",
